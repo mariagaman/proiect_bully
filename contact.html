@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — STOP Bullying</title>
+  <meta name="description" content="Contactează echipa STOP Bullying pentru parteneriate, colaborări sau întrebări." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,500,1,0" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span>STOP Bullying</span>
+      </a>
+      <button class="nav-toggle" aria-label="Meniu"><span class="material-symbols-rounded">menu</span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Acasă</a></li>
+        <li><a href="despre.html">Despre bullying</a></li>
+        <li><a href="resurse.html">Resurse</a></li>
+        <li><a href="ajutor.html">Cere ajutor</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Contact</h1>
+      <p>
+        Vrei să colaborezi cu noi, să devii voluntar sau ai o întrebare?
+        Scrie-ne — îți răspundem cât mai repede posibil.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col-uneven">
+      <div class="reveal">
+        <h2>Date de contact</h2>
+        <p style="color:var(--muted);">
+          Suntem o echipă dedicată siguranței online a tinerilor. Suntem
+          deschiși la parteneriate cu școli, ONG-uri, instituții și cercetători.
+        </p>
+
+        <div class="hotline" style="margin-top:18px;">
+          <strong>Email general</strong>
+          <a class="phone" style="font-size:1.2rem;" href="mailto:contact@stopbullying.ro">contact@stopbullying.ro</a>
+        </div>
+        <div class="hotline" style="margin-top:14px;">
+          <strong>Parteneriate</strong>
+          <a class="phone" style="font-size:1.2rem;" href="mailto:parteneri@stopbullying.ro">parteneri@stopbullying.ro</a>
+        </div>
+        <div class="hotline" style="margin-top:14px;">
+          <strong>Presă</strong>
+          <a class="phone" style="font-size:1.2rem;" href="mailto:presa@stopbullying.ro">presa@stopbullying.ro</a>
+        </div>
+
+        <h3 style="margin-top:32px;">Urmărește-ne</h3>
+        <p style="color:var(--muted);">Suntem activi pe rețelele sociale cu sfaturi, povești și campanii.</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-outline" href="#">Instagram</a>
+          <a class="btn btn-outline" href="#">TikTok</a>
+          <a class="btn btn-outline" href="#">YouTube</a>
+        </div>
+      </div>
+
+      <form class="form-card reveal" data-form>
+        <h2 style="margin-bottom:8px;">Scrie-ne un mesaj</h2>
+        <p style="color:var(--muted); margin-bottom:22px;">
+          Toate câmpurile marcate cu * sunt obligatorii.
+        </p>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="nume">Nume *</label>
+            <input type="text" id="nume" name="nume" required placeholder="Numele tău" />
+          </div>
+          <div class="field">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required placeholder="numele.tau@email.ro" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="rol">Sunt…</label>
+            <select id="rol" name="rol">
+              <option>Adolescent</option>
+              <option>Părinte</option>
+              <option>Profesor / Consilier</option>
+              <option>Psiholog</option>
+              <option>Cercetător</option>
+              <option>ONG / Instituție</option>
+              <option>Altul</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="subiect">Subiect *</label>
+            <input type="text" id="subiect" name="subiect" required placeholder="Despre ce vrei să discutăm?" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="mesaj">Mesajul tău *</label>
+          <textarea id="mesaj" name="mesaj" required placeholder="Scrie-ne aici…"></textarea>
+        </div>
+
+        <div class="field" style="flex-direction:row; align-items:center; gap:10px; margin-top:8px;">
+          <input type="checkbox" id="gdpr" required />
+          <label for="gdpr" style="font-weight:400; color:var(--muted);">
+            Sunt de acord ca datele mele să fie folosite exclusiv pentru a-mi răspunde.
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="margin-top:14px;">Trimite mesajul</button>
+        <div class="form-msg"></div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="color:white">
+            <span>STOP Bullying</span>
+          </div>
+          <p style="color:rgba(255,255,255,0.7); margin-top:12px;">
+            Platformă educațională dedicată combaterii bullying-ului și
+            hărțuirii online în România.
+          </p>
+        </div>
+        <div>
+          <h4>Navigare</h4>
+          <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="despre.html">Despre bullying</a></li>
+            <li><a href="resurse.html">Resurse</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ajutor</h4>
+          <ul>
+            <li><a href="ajutor.html">Cere ajutor</a></li>
+            <li><a href="tel:116111">Telefonul Copilului: 116 111</a></li>
+            <li><a href="tel:0800500333">Anti-bullying: 0800 500 333</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:contact@stopbullying.ro">contact@stopbullying.ro</a></li>
+            <li><a href="contact.html">Formular contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © <span data-year></span> STOP Bullying.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
